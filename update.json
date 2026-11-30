@@ -1,14 +1,14 @@
 {
   "name": "Hap Site Bridge",
   "slug": "hap-site-bridge",
-  "version": "1.4.7",
-  "download_url": "https://crm.hap-studio.it/hap-bridge-updates/hap-site-bridge-1.4.7.zip",
-  "homepage": "https://crm.hap-studio.it/",
+  "version": "1.4.8",
+  "download_url": "https://raw.githubusercontent.com/bbcapt/hap-site-bridge-updates/main/hap-site-bridge-1.4.8.zip",
+  "homepage": "https://hap-os.hap-studio.it/",
   "requires": "5.9",
   "tested": "6.7",
-  "last_updated": "2026-10-05",
+  "last_updated": "2026-12-01",
   "sections": {
-    "description": "Thin CRM bridge for Hap-managed WordPress sites. Private Hap release — remove on client handoff.",
-    "changelog": "Release 1.4.7"
+    "description": "Collega il sito a Hap OS. Hap OS invia da solo la firma per leggere le pagine.",
+    "changelog": "1.4.8 — Hap OS consegna la firma al plugin. Non serve modificare wp-config."
   }
 }
