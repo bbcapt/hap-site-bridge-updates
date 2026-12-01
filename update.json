@@ -1,14 +1,14 @@
 {
   "name": "Hap Site Bridge",
   "slug": "hap-site-bridge",
-  "version": "1.4.8",
-  "download_url": "https://raw.githubusercontent.com/bbcapt/hap-site-bridge-updates/main/hap-site-bridge-1.4.8.zip",
+  "version": "1.4.9",
+  "download_url": "https://raw.githubusercontent.com/bbcapt/hap-site-bridge-updates/main/hap-site-bridge-1.4.9.zip",
   "homepage": "https://hap-os.hap-studio.it/",
   "requires": "5.9",
   "tested": "6.7",
   "last_updated": "2026-12-01",
   "sections": {
-    "description": "Collega il sito a Hap OS. Hap OS invia da solo la firma per leggere le pagine.",
-    "changelog": "1.4.8 — Hap OS consegna la firma al plugin. Non serve modificare wp-config."
+    "description": "Collega il sito a Hap OS. Il plugin consegna la firma e il testo delle pagine.",
+    "changelog": "1.4.9 — L'elenco delle pagine include il testo, così Hap OS non deve leggere il sito pubblico."
   }
 }
