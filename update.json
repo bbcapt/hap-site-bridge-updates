@@ -1,14 +1,14 @@
 {
   "name": "Hap Site Bridge",
   "slug": "hap-site-bridge",
-  "version": "1.4.10",
-  "download_url": "https://raw.githubusercontent.com/bbcapt/hap-site-bridge-updates/main/hap-site-bridge-1.4.10.zip",
+  "version": "1.4.11",
+  "download_url": "https://raw.githubusercontent.com/bbcapt/hap-site-bridge-updates/main/hap-site-bridge-1.4.11.zip",
   "homepage": "https://hap-os.hap-studio.it/",
   "requires": "5.9",
   "tested": "6.7",
   "last_updated": "2026-12-01",
   "sections": {
-    "description": "Collega il sito a Hap OS. Il plugin consegna la firma e il testo già salvato delle pagine.",
-    "changelog": "1.4.10 — Il testo delle pagine arriva senza ricostruirle. La 1.4.9 chiudeva la richiesta con HTTP 502."
+    "description": "Collega il sito a Hap OS. Il plugin consegna articoli, pagine e gli altri tipi pubblici, con il testo già salvato.",
+    "changelog": "1.4.11 — L'elenco include ogni tipo pubblico del sito, con nome e numero di link interni. Non ricostruisce le pagine."
   }
 }
